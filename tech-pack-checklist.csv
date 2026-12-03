@@ -1,0 +1,15 @@
+Section,Item,Required,Example_Spec,Notes
+Overview,Style Name & Code,Yes,ITC-TEE-240-01,Use one unique code per silhouette
+Overview,Target Category,Yes,Unisex Heavyweight Crew-Neck Tee,Specify fit block (boxy / regular / slim)
+Overview,Target Quantity & Size Ratio,Yes,100 pcs (S:15 M:35 L:35 XL:15),Confirm MOQ per colorway before sampling
+Fabric & BOM,Main Fabric Composition,Yes,100% Combed Ring-Spun Cotton,Include pre-shrunk or enzyme wash finish
+Fabric & BOM,Main Fabric Weight (GSM),Yes,240 GSM Single Jersey,Heavier GSM increases drape and structure
+Fabric & BOM,Trim & Ribbing Spec,Yes,1x1 Cotton Rib 280 GSM 2.5cm collar,Match dye lot to main body fabric
+Fabric & BOM,Color Reference,Yes,Pantone 19-4005 TCX (Jet Black),Physical swatch recommended for bulk dye match
+Measurements,Points of Measure (POM),Yes,Chest / Body Length / Shoulder / Sleeve,Measure flat in cm with tolerance (+/- 1.0 cm)
+Measurements,Base Sample Size,Yes,Size M (Prototype & Fit Sample),Approve base size before full size-set grading
+Artwork,Decoration Method,Yes,Water-based Screen Print (Front + Back),Specify screen print / DTG / DTF / embroidery
+Artwork,Artwork File & Placement,Yes,Vector AI/PDF 28cm wide 8cm below collar,Provide Pantone ink codes or 300 DPI PNG
+Branding,Main & Care Labels,Yes,Woven neck label + printed wash care label,Include fiber % and country of origin per market
+Packaging,Folding & Polybag Spec,Yes,Individual frosted zip bag with size sticker,Add carton marking rules for international shipping
+Quality Control,Pre-Production Sample (PPS) Sign-Off,Yes,Written approval on fit fabric print & trims,Bulk cutting starts only after PPS approval
